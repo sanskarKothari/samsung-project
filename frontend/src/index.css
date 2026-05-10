@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app: #0f1115;           /* Deep Charcoal */
+  --color-card: #161920;          /* Subtle Navy-Gray */
+  --color-borderCol: #242933;     /* Muted Steel */
+  --color-textMain: #e5e9f0;      /* Ice White */
+  --color-textMuted: #9ba3b2;     /* Slate Gray */
+  --color-accentPrimary: #81a1c1; /* Frosted Blue */
+  --color-accentSecondary: #b48ead;/* Humanized Lavender */
+  --color-accentSuccess: #a3be8c; /* Soft Moss Green */
+}
+
+body {
+  background-color: var(--color-app);
+  color: var(--color-textMain);
+}
